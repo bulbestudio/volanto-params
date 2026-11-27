@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 2,
-  "issuedAt": "2026-10-09T00:00:00Z",
+  "sequence": 3,
+  "issuedAt": "2026-11-16T00:00:00Z",
   "flags": { "paywall_enabled": false, "free_auto_trips_per_month": 20 },
   "FR": {
     "scales": [
@@ -32,6 +32,37 @@
             { "upToKm": 20000, "rate": "0.394", "fixed": "1515" },
             { "rate": "0.470", "fixed": "0" } ] }
         ]
+      }
+    ],
+    "realExpenses": [
+      {
+        "incomeYear": 2025,
+        "source": "BOI-BAREME-000035-20260217 ; impots.gouv.fr, frais de repas, frais de transport, télétravail",
+        "flatRate": "0.10",
+        "flatMin": "509",
+        "flatMax": "14555",
+        "homeMeal": "5.45",
+        "teleworkDay": "2.70",
+        "teleworkMonth": "59.40",
+        "teleworkYear": "626.40",
+        "commuteCapKm": 40
+      }
+    ],
+    "holidays": [
+      {
+        "year": 2025,
+        "source": "Code du travail, art. L3133-1 ; dates mobiles calculées depuis Pâques (20 avril 2025)",
+        "dates": ["2025-01-01", "2025-04-21", "2025-05-01", "2025-05-08", "2025-05-29", "2025-06-09", "2025-07-14", "2025-08-15", "2025-11-01", "2025-11-11", "2025-12-25"]
+      },
+      {
+        "year": 2026,
+        "source": "Code du travail, art. L3133-1 ; service-public.gouv.fr F2405",
+        "dates": ["2026-01-01", "2026-04-06", "2026-05-01", "2026-05-08", "2026-05-14", "2026-05-25", "2026-07-14", "2026-08-15", "2026-11-01", "2026-11-11", "2026-12-25"]
+      },
+      {
+        "year": 2027,
+        "source": "Code du travail, art. L3133-1 ; service-public.gouv.fr F2405",
+        "dates": ["2027-01-01", "2027-03-29", "2027-05-01", "2027-05-06", "2027-05-08", "2027-05-17", "2027-07-14", "2027-08-15", "2027-11-01", "2027-11-11", "2027-12-25"]
       }
     ]
   }
